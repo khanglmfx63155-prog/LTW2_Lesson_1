@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "../../Icantech_Web1"
+	},
+	{
+		"path": ".."
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Icantech_Web2"
+  }
+}
